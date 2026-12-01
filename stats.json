@@ -20,13 +20,14 @@
       "02_medium": 0,
       "03_hard": 0
     },
+    "hacker_rank/swe_prep_kit": 1,
     "hacker_rank/python": 21,
-    "hacker_rank/interview_prep": 0,
+    "hacker_rank/interview_prep": 1,
     "hacker_rank/problem_solving": 18
   },
-  "total": 591,
+  "total": 593,
   "by_language": {
-    "python": 325,
+    "python": 327,
     "mysql": 15,
     "cpp": 248,
     "js_ts": 3
@@ -37,8 +38,9 @@
     "03_hard": 24
   },
   "hacker_rank_only": {
+    "swe_prep_kit": 1,
     "python": 21,
-    "interview_prep": 0,
+    "interview_prep": 1,
     "problem_solving": 18
   }
 }
