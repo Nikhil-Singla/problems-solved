@@ -3,7 +3,7 @@ class Solution:
         stack = []
 
         for i in s:
-            if stack and (abs(ord(stack[-1]) - ord(i))%24 == 1):
+            if stack and (abs(ord(stack[-1]) - ord(i)) in (1, 25)):
                 stack.pop()
             else:
                 stack.append(i)
