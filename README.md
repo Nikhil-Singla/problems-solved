@@ -21,7 +21,7 @@ This repository documents my problem-solving journey across data structures, alg
 
 <!-- STATS:START -->
 - **Total Problems Solved**: 598
-- **Languages Used**: python (332), mysql (15), cpp (248), js_ts (3)
+- **Languages Used**: python (332), cpp (248), mysql (15), js_ts (3)
 - **Leetcode Breakdown**:
   - Easy: 340
   - Medium: 192
