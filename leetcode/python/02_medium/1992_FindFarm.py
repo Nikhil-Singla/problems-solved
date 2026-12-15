@@ -6,35 +6,25 @@ class Solution:
         counted = set()
         ret = []
 
-        def count_rectangle(top_left, bottom_right):
-            x1, y1 = top_left
-            x2, y2 = bottom_right
-            for i in range(x1, x2+1):
-                for j in range(y1, y2+1):
-                    counted.add((i, j))
-            return None
-
         for i in range(rows):
             for j in range(cols):
-                if (i,j) in counted:
-                    continue
-                
-                elif land[i][j] == 1:
+                if(
+                    (land[i][j] == 1) and    # Its a farm
+                    (i == 0 or land[i-1][j] == 0) and   # Its either top of the row, or lies in the top of the rect
+                    (j == 0 or land[i][j-1] == 0)       # It also is either leftmost, or lies in the left of the rect
+                ):
                     topleft = [i, j]
                     bottomright = [i, j]
                     for tmp in range(i+1, rows):
                         if land[tmp][j] == 0:
                             break
-                        else:
-                            bottomright[0] += 1
+                        bottomright[0] += 1
 
                     for tmp in range(j+1, cols):
                         if land[i][tmp] == 0:
                             break
-                        else:
-                            bottomright[1] += 1
+                        bottomright[1] += 1
 
-                    count_rectangle(topleft, bottomright)
-                    ret.append( topleft + bottomright )
+                    ret.append(topleft + bottomright)
 
         return ret
