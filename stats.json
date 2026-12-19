@@ -1,7 +1,17 @@
 {
   "platforms": {
+    "leetcode/js_ts": {
+      "01_easy": 3,
+      "02_medium": 0,
+      "03_hard": 0
+    },
+    "leetcode/mysql": {
+      "01_easy": 14,
+      "02_medium": 1,
+      "03_hard": 0
+    },
     "leetcode/python": {
-      "01_easy": 140,
+      "01_easy": 141,
       "02_medium": 145,
       "03_hard": 19
     },
@@ -10,37 +20,27 @@
       "02_medium": 47,
       "03_hard": 6
     },
-    "leetcode/mysql": {
-      "01_easy": 14,
-      "02_medium": 1,
-      "03_hard": 0
-    },
-    "leetcode/js_ts": {
-      "01_easy": 3,
-      "02_medium": 0,
-      "03_hard": 0
-    },
-    "hacker_rank/problem_solving": 18,
+    "hacker_rank/swe_prep_kit": 1,
     "hacker_rank/python": 21,
-    "hacker_rank/interview_prep": 1,
-    "hacker_rank/swe_prep_kit": 1
+    "hacker_rank/problem_solving": 18,
+    "hacker_rank/interview_prep": 1
   },
-  "total": 600,
+  "total": 601,
   "by_language": {
-    "python": 334,
-    "cpp": 248,
+    "js_ts": 3,
     "mysql": 15,
-    "js_ts": 3
+    "python": 335,
+    "cpp": 248
   },
   "leetcode_only": {
-    "01_easy": 341,
+    "01_easy": 342,
     "02_medium": 193,
     "03_hard": 25
   },
   "hacker_rank_only": {
-    "problem_solving": 18,
+    "swe_prep_kit": 1,
     "python": 21,
-    "interview_prep": 1,
-    "swe_prep_kit": 1
+    "problem_solving": 18,
+    "interview_prep": 1
   }
 }
