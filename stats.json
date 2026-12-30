@@ -11,7 +11,7 @@
       "03_hard": 0
     },
     "leetcode/python": {
-      "01_easy": 142,
+      "01_easy": 143,
       "02_medium": 148,
       "03_hard": 19
     },
@@ -25,15 +25,15 @@
     "hacker_rank/problem_solving": 18,
     "hacker_rank/interview_prep": 1
   },
-  "total": 605,
+  "total": 606,
   "by_language": {
     "js_ts": 3,
     "mysql": 15,
-    "python": 339,
+    "python": 340,
     "cpp": 248
   },
   "leetcode_only": {
-    "01_easy": 343,
+    "01_easy": 344,
     "02_medium": 196,
     "03_hard": 25
   },
