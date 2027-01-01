@@ -1,7 +1,7 @@
 {
   "platforms": {
     "leetcode/python": {
-      "01_easy": 144,
+      "01_easy": 145,
       "02_medium": 148,
       "03_hard": 19
     },
@@ -25,15 +25,15 @@
     "hacker_rank/problem_solving": 18,
     "hacker_rank/swe_prep_kit": 1
   },
-  "total": 607,
+  "total": 608,
   "by_language": {
-    "python": 341,
+    "python": 342,
     "mysql": 15,
     "cpp": 248,
     "js_ts": 3
   },
   "leetcode_only": {
-    "01_easy": 345,
+    "01_easy": 346,
     "02_medium": 196,
     "03_hard": 25
   },
